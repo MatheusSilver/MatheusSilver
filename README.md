@@ -115,7 +115,9 @@ Open source study platform for the Japanese Language Proficiency Test, tracking 
   <img src="https://github-readme-stats-phi-two-97.vercel.app/api/pin/?username=Dona-Be&repo=DonaBe&show_icons=true&title_color=F4D402FF&icon_color=FFFF8F&text_color=c9d1d9&bg_color=0d1117&hide_border=false" alt="DonaBe repository card" />
 </a>
 
-Helps donors find charities close to them, with each institution posting what it needs and donors registering what they intend to give. Built for the Object-Oriented Programming course as a React front end over a FastAPI backend, with PostGIS on PostgreSQL powering the proximity search and Google sign-in.
+Built for the Advanced Topics of Object-Oriented Programming course, it is built using a React front end over a FastAPI backend, with PostGIS on PostgreSQL powering the proximity search and Google sign-in.
+
+The core focus of this project, was to learn how to better design systems using POO good practices.
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="26" alt="React" />
 <img width="10" />
@@ -138,7 +140,9 @@ Helps donors find charities close to them, with each institution posting what it
   <img src="https://github-readme-stats-phi-two-97.vercel.app/api/pin/?username=ConectAgro-USP&repo=ConectAgro&show_icons=true&title_color=F4D402FF&icon_color=FFFF8F&text_color=c9d1d9&bg_color=0d1117&hide_border=false" alt="ConectAgro repository card" />
 </a>
 
-Connects local farmers with apartment buildings whose residents pool their orders, so they buy fresh produce straight from the grower. A React and Tailwind front end over a FastAPI backend, with SQLModel on PostgreSQL and sign-in through Google or email.
+Built for the Software Engineering course, it is A React and Tailwind front end over a FastAPI backend, with SQLModel on PostgreSQL and sign-in through Google or email.
+
+This project was developed with the object to understand how to organize, and integrate good SWE practices into a brand new project from the idea to the final deploy.
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="26" alt="React" />
 <img width="10" />
