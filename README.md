@@ -108,6 +108,54 @@ Open source study platform for the Japanese Language Proficiency Test, tracking 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/Dona-Be/DonaBe">
+  <img src="https://github-readme-stats-phi-two-97.vercel.app/api/pin/?username=Dona-Be&repo=DonaBe&show_icons=true&title_color=F4D402FF&icon_color=FFFF8F&text_color=c9d1d9&bg_color=0d1117&hide_border=false" alt="DonaBe repository card" />
+</a>
+
+Helps donors find charities close to them, with each institution posting what it needs and donors registering what they intend to give. Built for the Object-Oriented Programming course as a React front end over a FastAPI backend, with PostGIS on PostgreSQL powering the proximity search and Google sign-in.
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="26" alt="React" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="26" alt="TypeScript" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="26" alt="Tailwind CSS" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="26" alt="FastAPI" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="26" alt="Python" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="26" alt="PostgreSQL" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="26" alt="Docker" />
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/ConectAgro-USP/ConectAgro">
+  <img src="https://github-readme-stats-phi-two-97.vercel.app/api/pin/?username=ConectAgro-USP&repo=ConectAgro&show_icons=true&title_color=F4D402FF&icon_color=FFFF8F&text_color=c9d1d9&bg_color=0d1117&hide_border=false" alt="ConectAgro repository card" />
+</a>
+
+Connects local farmers with apartment buildings whose residents pool their orders, so they buy fresh produce straight from the grower. A React and Tailwind front end over a FastAPI backend, with SQLModel on PostgreSQL and sign-in through Google or email.
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="26" alt="React" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="26" alt="TypeScript" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="26" alt="Tailwind CSS" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="26" alt="FastAPI" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="26" alt="Python" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="26" alt="PostgreSQL" />
+<img width="10" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="26" alt="Docker" />
+
+</td>
+</tr>
 </table>
 
 ### Game Development
